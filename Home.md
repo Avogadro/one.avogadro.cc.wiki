@@ -3,6 +3,7 @@
 Much like a wiki, [Avogadro.cc](https://avogadro.cc/) is editable by its readers. Unlike a wiki though, the editing process does not take place on the website itself; instead, it happens here, on GitHub to allow review and prevent spam. If you don't know about Git, head to [Git's official website](http://git-scm.com/), or consult the [GitHub help on Git](http://help.github.com/).
 
 Making changes to Avogadro.cc is quite easy:
+
 1. **find** something to add/fix/update
 2. **propose** your change here (how exactly? See below)
 3. **wait** for a review and approval
